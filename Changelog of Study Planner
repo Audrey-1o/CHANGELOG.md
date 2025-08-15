@@ -1,0 +1,8 @@
+^CHANGELOG
+-This file lists all the updates made to our study planner
+
+^ Version v1.0.0 – August 15, 2025
+- First version of the program.
+- User can:
+  - Sign in/Log in
+  - Create a to-do-list
